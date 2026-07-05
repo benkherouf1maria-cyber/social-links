@@ -1,0 +1,109 @@
+:root{
+    --lightGrey: hsl(0, 0%, 20%);
+    --midGrey: hsl(0, 0%, 12%);
+    --darkGrey: hsl(0, 0%, 8%);
+    --white: hsl(0, 0%, 100%);
+    --green: hsl(75, 94%, 57%);
+}
+
+@font-face {
+    font-family: "jack";
+    src: url("assets/fonts/Inter-VariableFont_slnt,wght.ttf") format("truetype");
+    font-weight: 100 700;
+    font-style: normal; 
+}
+
+*{
+    box-sizing: border-box;  
+    margin: 0rem;
+    
+}
+
+body{
+    background-color: var(--darkGrey);
+    
+}
+
+.container{
+    display: grid;
+    place-content: center; 
+    min-height: 100vh;
+    min-width:100vw;
+}
+
+.social-links-profile{
+    background-color: var(--midGrey);
+    display:flex;
+    flex-direction: column;
+    align-items: center;
+    max-width: 98%;
+    width: fit-content;
+    height:auto;
+    padding: 2rem;
+    color: var(--white);
+    border-radius: 0.5rem;
+    font-family: "jack";
+}
+
+.social-links-profile img{
+    width: 5rem;
+    border-radius: 50%;
+    margin-block-end: 1.5rem;
+    
+}
+
+.name{
+    font-size: clamp(1.2rem,2vw,1.5rem);
+    font-weight: 700;
+    margin-block-end: 0.5rem;
+}
+
+.address{
+    font-size: clamp(0.5rem,2vw,0.875rem);
+    font-weight: 600;
+    color: var(--green);
+    margin-block-end: 1.5rem;
+
+}
+
+.profession{
+    font-size: clamp(0.5rem,2vw,0.875rem);
+    font-weight: 200;
+    margin-block-end: 1rem;
+    
+}
+
+.social-media{
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 0.625rem;
+    
+}
+
+.social{
+    
+    display: grid;
+    place-content: center; 
+    background-color: var(--lightGrey);
+    border-radius: 0.4rem;
+    color: var(--white);
+    font-weight: 600;
+    font-size:clamp(0.4rem,2vw,0.7rem);
+    width: 100%;
+    height: 2rem;
+    text-align: center;
+    margin:0rem;
+   
+}
+
+.social:hover{
+    color: var(--darkGrey);
+    background-color: var(--green);
+}
+
+
+
+
+
+
